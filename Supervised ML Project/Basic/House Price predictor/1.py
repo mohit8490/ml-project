@@ -11,6 +11,16 @@ from sklearn.metrics import (
     r2_score
 )
 
+
+# ---------------------------------
+# in this only linear regression is used to predict the house price. in this we need to predict the price of the house based on the features given in the dataset. 
+# if we need to predict tha ans. in True/False then we can use classification algorithm. but in this we need to predict the price of the house which is a continuous variable. so we will use regression algorithm.
+# ----------------------------------------
+
+
+
+
+
 # =========================================
 # LOAD DATA
 # =========================================
